@@ -30,5 +30,8 @@
     "docs": "typedoc",
     "build": "tsc"
   },
-  "types": "./dist/index.d.ts"
+  "types": "./dist/index.d.ts",
+  "allowScripts": {
+    "esbuild@0.14.54": true
+  }
 }
